@@ -1,0 +1,47 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>@ViewData["Title"] - User Management System</title>
+
+    <link href="~/lib/bootstrap/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <link href="~/lib/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet" />
+
+    <style>
+            html {
+                position: relative;
+                min-height: 100%;
+            }
+
+            body {
+                background: #f8f9fa;
+                margin-bottom: 70px;
+            }
+
+            .page-content {
+                padding-top: 30px;
+                padding-bottom: 30px;
+            }
+    </style>
+
+</head>
+
+<body>
+
+    <partial name="_Navbar" />
+
+    <div class="container page-content">
+
+        @RenderBody()
+
+    </div>
+
+    <partial name="_Footer" />
+
+    <script src="~/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+
+    @await RenderSectionAsync("Scripts", required: false)
+
+</body>
+</html>
